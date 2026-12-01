@@ -1,4 +1,19 @@
-# My Little Office
+# My Little Office — AI Agent Workflow
+
+> **AI Agent & Automation** · 2026.10 이후 기록 · 개인 100%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 목표 | Codex CLI 기반 역할별 업무 배정, 작업 사본 실행, 승인·검토·상태 관리 |
+| 결과 / 구현 범위 | 최대 6개 업무 배정 및 순차 실행. 일부 테스트는 모의 응답. |
+| 기술 | Python · Codex CLI · MCP · SQLite · JavaScript |
+| 참여 | 2026.10 이후 기록 · 개인 100% (본인 확인 기준; AI 도구 활용과 구분) |
+
+[포트폴리오 아카이브](https://ryemso.github.io/Portpolio/#archive)
+
+---
 
 직무별 AI 직원과 함께 제품·서비스 사업을 진행하는 작은 픽셀 사무실.
 
